@@ -1,0 +1,10 @@
+@import "tailwindcss";
+/* Custom DateRange CSS để bo góc và sửa màu */
+.rdrCalendarWrapper {
+    font-family: inherit !important;
+    background: transparent !important;
+}
+
+.rdrDayToday .rdrDayNumber span:after {
+    background: #0d9488 !important;
+}
